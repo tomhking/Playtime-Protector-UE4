@@ -1,0 +1,40 @@
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+UE4SS.log
+UE4SS*.log
+
+# Temp / backup
+*.tmp
+*.bak
+*.swp
+
+# Archives (I assume you don't want to version release zips)
+*.zip
+*.7z
+*.rar
+
+# Build/output folders (if you add packaging later)
+dist/
+build/
+out/
+Release/
+Releases/
+
+# If you ever accidentally copy whole game folders into the repo, ignore common heavy stuff
+Binaries/
+Saved/
+Intermediate/
+DerivedDataCache/
